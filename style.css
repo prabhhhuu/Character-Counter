@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+
+ 
+    background: linear-gradient(darkblue, rgb(1, 1, 39));
+    min-height: 100vh;
+
+    color: white;
+}
+
+h2 {
+    margin-bottom: 5px;
+    color: white;
+}
+
+.limit-text {
+    color: #b0b0c0;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    border: 1px solid #445;
+    border-radius: 6px;
+    resize: none;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+}
+
+textarea::placeholder {
+    color: #9999aa;
+}
+
+.progress-track {
+    width: 100%;
+    height: 6px;
+    background: #eee;
+    border-radius: 4px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: #4caf50; 
+    transition: width 0.15s ease, background 0.15s ease;
+}
+
+#counter {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #e0e0e0;
+    transition: color 0.15s ease;
+}
+
+#counter.near-limit {
+    color: #e69500;
+    font-weight: bold;
+}
+
+#counter.at-limit {
+    color: red;
+    font-weight: bold;
+}
+
+#warning {
+    color: red;
+    font-size: 13px;
+    font-weight: bold;
+    min-height: 18px;
+}
